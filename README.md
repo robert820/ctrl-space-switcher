@@ -41,14 +41,14 @@
 
 | 檔案 | 大小 | VirusTotal |
 | --- | --- | --- |
-| `CtrlSpaceSwitcher.exe` | `9.39 MB` | [VirusTotal](https://www.virustotal.com/gui/file/ffd85504cb63d282c2767122bf37cc20e406e632538a9e1f637d7474d9e42f8b) |
+| `CtrlSpaceSwitcher-v1.0.0.exe` | `9.39 MB` | [VirusTotal](https://www.virustotal.com/gui/file/ffd85504cb63d282c2767122bf37cc20e406e632538a9e1f637d7474d9e42f8b) |
 
 <details><summary><strong>SHA-256 雜湊值與驗證指令</strong></summary>
 
 `ffd85504cb63d282c2767122bf37cc20e406e632538a9e1f637d7474d9e42f8b`
 
 ```powershell
-certutil -hashfile CtrlSpaceSwitcher.exe SHA256
+certutil -hashfile CtrlSpaceSwitcher-v1.0.0.exe SHA256
 ```
 
 </details>
