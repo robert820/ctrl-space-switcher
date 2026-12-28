@@ -57,8 +57,9 @@ certutil -hashfile CtrlSpaceSwitcher-v1.0.1.exe SHA256
 
 | 操作系统 | 支持状态 | 说明 |
 | --- | --- | --- |
-| Windows 11 / 10 (64-bit) | 完整支持 | 建议使用最新版本 |
-| Windows 10 (32-bit) / Win7 SP1 | 完整支持 | 免安装单一执行档 |
+| Windows 11 / 10 (64-bit / 32-bit) | 完整支持 | v1.0.1 已于 Win10 64/32 位实测启动与关闭（`CloseAction=2`，退出码 0） |
+| Windows 8.1 / 8 (64-bit / 32-bit) | 完整支持 | v1.0.1 已于 64/32 位实测启动与关闭（`CloseAction=2`，退出码 0） |
+| Windows 7 SP1 (64-bit / 32-bit) | 完整支持 | v1.0.1 已于 64/32 位实测启动与关闭（`CloseAction=2`，退出码 0） |
 
 ## 支持与官方专页
 
